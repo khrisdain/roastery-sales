@@ -1,4 +1,5 @@
 # roastery-sales
+![Sales site](https://github.com/khrisdain/roastery-sales/actions/workflows/site.yml/badge.svg)
 
 Monthly sales for the roastery, one CSV per month in `data/sales/`, with the product list in `data/products.csv`.
 
